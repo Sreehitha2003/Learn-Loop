@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "health": [
   {
    "source": "OpenAI",
@@ -19,7 +19,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "items": 11
+   "items": 12
   },
   {
    "source": "MCP blog",
@@ -29,7 +29,7 @@
   {
    "source": "Simon Willison",
    "ok": true,
-   "items": 22
+   "items": 20
   },
   {
    "source": "Latent Space",
@@ -39,12 +39,12 @@
   {
    "source": "MIT Technology Review",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "source": "The Verge AI",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "source": "Hacker News",
