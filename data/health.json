@@ -1,25 +1,25 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 19
+   "items": 16
   },
   {
    "source": "Google AI",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "source": "Google DeepMind",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "source": "Hugging Face",
    "ok": true,
-   "items": 12
+   "items": 10
   },
   {
    "source": "MCP blog",
@@ -29,7 +29,7 @@
   {
    "source": "Simon Willison",
    "ok": true,
-   "items": 19
+   "items": 14
   },
   {
    "source": "Latent Space",
@@ -44,7 +44,7 @@
   {
    "source": "The Verge AI",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "source": "Hacker News",
