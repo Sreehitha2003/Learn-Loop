@@ -1,5 +1,71 @@
 [
  {
+  "t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "u": "https://huggingface.co/blog/qwen4",
+  "d": "2026-12-04",
+  "sum": "",
+  "src": "Hugging Face",
+  "topics": [
+   "open-models"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Silicon Valley, is this your king?",
+  "u": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+  "d": "2026-12-04",
+  "sum": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibl",
+  "src": "The Verge AI",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Rumors of the encryption AI apocalypse keep coming",
+  "u": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "d": "2026-12-04",
+  "sum": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" de",
+  "src": "The Verge AI",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "u": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "d": "2026-12-04",
+  "sum": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to ",
+  "src": "The Verge AI",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "u": "https://openai.com/business/customer-stories/intuit",
+  "d": "2026-12-03",
+  "sum": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+  "src": "OpenAI",
+  "topics": [
+   "security"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Pillsbury is rethinking access to its collective legal knowledge",
+  "u": "https://openai.com/business/customer-stories/pillsbury",
+  "d": "2026-12-03",
+  "sum": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "src": "OpenAI",
+  "topics": [
+   "ai-at-work"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
   "t": "The demand for frontier intelligence",
   "u": "https://openai.com/index/the-demand-for-frontier-intelligence",
   "d": "2026-12-03",
@@ -9,7 +75,213 @@
    "fundamentals"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Introducing mid-conversation instructions in the Gemini API",
+  "u": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "d": "2026-12-03",
+  "sum": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+  "src": "Google AI",
+  "topics": [
+   "context-eng"
+  ],
+  "launch": true,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "The latest AI news we announced in November 2026",
+  "u": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "d": "2026-12-03",
+  "sum": "Here are Google’s latest AI updates from November 2026",
+  "src": "Google AI",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "3 Gemini holiday trends — and prompts to try",
+  "u": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "d": "2026-12-03",
+  "sum": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+  "src": "Google AI",
+  "topics": [
+   "context-eng"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "u": "https://huggingface.co/blog/allenai/molmo3",
+  "d": "2026-12-03",
+  "sum": "",
+  "src": "Hugging Face",
+  "topics": [
+   "multimodal"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Quoting Matthew Prince",
+  "u": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+  "d": "2026-12-03",
+  "sum": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — M",
+  "src": "Simon Willison",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+  "u": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+  "d": "2026-12-03",
+  "sum": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+  "src": "Latent Space",
+  "topics": [
+   "context-eng"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+  "u": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+  "d": "2026-12-03",
+  "sum": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+  "src": "Latent Space",
+  "topics": [
+   "fundamentals"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Rethinking governance for AI at scale",
+  "u": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "d": "2026-12-03",
+  "sum": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational con",
+  "src": "MIT Technology Review",
+  "topics": [
+   "strategy"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Building for two complementary modes of AI work",
+  "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+  "d": "2026-12-03",
+  "sum": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where t",
+  "src": "MIT Technology Review",
+  "topics": [
+   "security"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Google has a new game-making tool for ‘co-creation’ with AI",
+  "u": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+  "d": "2026-12-03",
+  "sum": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. ",
+  "src": "The Verge AI",
+  "topics": [
+   "tools"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "My AI shopping agent failed me on Black Friday",
+  "u": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+  "d": "2026-12-03",
+  "sum": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout",
+  "src": "The Verge AI",
+  "topics": [
+   "agents",
+   "rag"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "LinkedIn still has a ton of AI posts",
+  "u": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+  "d": "2026-12-03",
+  "sum": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to ",
+  "src": "The Verge AI",
+  "topics": [
+   "strategy"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon bans AI toys that taught kids about bondage and finding knives",
+  "u": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+  "d": "2026-12-03",
+  "sum": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its appro",
+  "src": "The Verge AI",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Bitcoin prices plunge after warnings of AI cryptography risks",
+  "u": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+  "d": "2026-12-03",
+  "sum": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bi",
+  "src": "The Verge AI",
+  "topics": [
+   "cost",
+   "security"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "The head of Zocdoc is preparing for a world without websites",
+  "u": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+  "d": "2026-12-03",
+  "sum": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly wi",
+  "src": "The Verge AI",
+  "topics": [
+   "agents"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+  "u": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+  "d": "2026-12-03",
+  "sum": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - iss",
+  "src": "The Verge AI",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Anthropic & AWS: Running Claude on AWS AI Factories",
+  "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRtM2E4eFI3UGFJYVRLSXFDTHhiZHB5YWhReldCcjRtbDhsRllqM212MC0wdGFMaWhTZ25iRTdleUI0TXJyNHliWS02WFVaTkJvX09rYXBUa3pKMVBBQ2UzeFZBaEdtWjExRkNheTR3QlRON1Y1ejI0c1laREwwenVB?oc=5",
+  "d": "2026-12-03",
+  "sum": "Anthropic & AWS: Running Claude on AWS AI Factories AI Magazine",
+  "src": "AI Magazine",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips",
+  "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb19VRlZ3LTJ4MGhBTkk0MzB4b3FIMVF5VW1jUmJTZ0hPeWNkVy15bVc2NF9TZ3R2dXpVa3Z5Ti1EcmNOeHlwMXlqbk84RjN3NVptbHJPMHFpdFl3c01ITG1acE81cHJfQm1yTllwbzFlSU55NWRDcnZGYWRnV3ZQMktjdHdNa0Z4UmV6dVV5WXR6YkIyc3Z6QUFGM3dlbTZhMUlIZFBTZzBRQ3VzNXYxamZXRWNmOFEyb1gtVnd3?oc=5",
+  "d": "2026-12-03",
+  "sum": "Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips Forbes",
+  "src": "Forbes",
+  "topics": [],
+  "launch": true,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
@@ -34,7 +306,133 @@
    "skills"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Joint statement on transition to post-quantum cryptography",
+  "u": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "d": "2026-12-02",
+  "sum": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+  "src": "OpenAI",
+  "topics": [
+   "strategy"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "u": "https://openai.com/business/customer-stories/godaddy",
+  "d": "2026-12-02",
+  "sum": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+  "src": "OpenAI",
+  "topics": [
+   "security"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Momentic builds software tests that adapt as products change",
+  "u": "https://openai.com/business/customer-stories/momentic",
+  "d": "2026-12-02",
+  "sum": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+  "src": "OpenAI",
+  "topics": [
+   "agents"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "ty 1.0",
+  "u": "https://simonwillison.net/2026/Dec/1/ty/",
+  "d": "2026-12-02",
+  "sum": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migra",
+  "src": "Simon Willison",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+  "u": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+  "d": "2026-12-02",
+  "sum": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+  "src": "Latent Space",
+  "topics": [
+   "multimodal"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Wellbeing and AI use: a study of 2,000 Claude users",
+  "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+  "d": "2026-12-02",
+  "sum": "Wellbeing and AI use: a study of 2,000 Claude users Anthropic",
+  "src": "Anthropic",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "AWS is making Anthropic Claude available on-premises for the first time",
+  "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
+  "d": "2026-12-02",
+  "sum": "AWS is making Anthropic Claude available on-premises for the first time TechCrunch",
+  "src": "TechCrunch",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+  "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+  "d": "2026-12-02",
+  "sum": "Amazon unveils new open-weight AI model, faster chip at annual conference Reuters",
+  "src": "Reuters",
+  "topics": [
+   "open-models"
+  ],
+  "launch": true,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic",
+  "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUJTZ3lla0x6Q3ZsWHVSb2hDa2QwRnl3cEM1OUpTN24tS3VKZzBHWG45c3g5cW5Bb3VtSnc1bHJOcUVaSGJuazNUZnFTQmZCT1VuME1OVVJoQ25RR0xweUpKYnF6MkNkcjIxNUtvdlV4MEF3ajRCTFktQU1IbDVpdTlfTFNUZDBsTnVwdEZXVTQ5dmpaMkNHbmx5T2JxSzVoV1dYMTEwb0pwLXhMQ1NwT3hvbkxwaC03MzlWZ1FLMGJKZ3F2QVVnQ3Vub0c1cDlKMTVkVm82WmMtbGEyeFHSAeMBQVVfeXFMTXg0UUpJX05SV2RNR3NHaXhwMTQ2V2VBSXVFUXhISlRNMlQzS050VGd0a3E3QWFSOGtsMC0wN3haOFJnZ2JXUGtMbFZhcGtVWTYtbDctVHIyYTF1Q3R0akh4ajdNNE5lX0YxRFVPMDVhNTJOel9KdC1fN1J6QWhRU0RmNUNhZ2dqcFNObUVGcUdtb0ZjNjZ2ZlltNnc2cTR0VDROdEpkNmstQWpfWXQ1TEJnTGlQOWJKRjUweTJOV3Qxcy1DZWYyTEtZSmIxSXZtWjI5VzRZU0lSaExqUmNvNnVfcGc?oc=5",
+  "d": "2026-12-02",
+  "sum": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic ET Enterprise AI",
+  "src": "ET Enterprise AI",
+  "topics": [
+   "open-models",
+   "strategy"
+  ],
+  "launch": true,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon Launches Ergo AI Model And New Trainium3 Chip",
+  "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3dPWm8yWXpBaHB5bEtNdWVscndYQ2IxeTg4NWJGem5DN0xpWm9oaUQyUkNCOGJIaTd2enV4RmFta2JYSXJveHRBT3Q0ZEZUdU5HUzhwZVJZdy1mR0M3MUdyRmZIamhSOHQ5TU8xVENQck95bzJZeVBocnBDMVhFd1UtcVBENHRiVDdaU0k5SXVSclU?oc=5",
+  "d": "2026-12-02",
+  "sum": "Amazon Launches Ergo AI Model And New Trainium3 Chip APAC Media",
+  "src": "APAC Media",
+  "topics": [],
+  "launch": true,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon launches Ergo, its first open-weight AI model built for coding and AI agents",
+  "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYW9tRmtQRWFyVktmcjN3ZjY3NV8tSGZfblQ0NWZKSGYtcEd0cUtDbFlpUGw2VkVjTC1pZUNjZENpNEJFd2NXa20xTDc1eGRiTk4xeFJtbFJEOTJOLWhrZDhuRUYybEJQNmZ5UTA0YnFWSHlVclJDV2dDQkRFYmhjOG9XQTBFRDhEWDV3Zk1ZbVZqa1ljcjc4Z0djSnVxRzV1SV94TnlPOUxlYURFeEVWcWtzOVpjRXZsY0xPMmNQZVUzRGJ1TS15M0tVWVVpcmk0QXgySC1GbzgxSm5hbEp1UVRib9IB6AFBVV95cUxOWEptc0dPVkF5WVRrN2pEM2c5OXVsQ05xNVIyQVd5RFlTVGdRUlBhemZ3cDJfQVNfTW5WcGI5ODFBdHRJOWQ0N0lPRzdIbXZnUlVqSlpFcmdwMTBjZEVGVEhuY3Z1TXUtdmZOOFlGYjEyeXpDRlc2VUgwdVBELU94Tkg4eWtFS1pJTDctdWFMd25Qb01vc0VSdzZuTTNXLTBBR3FZWFNPQnBMWFhlVTFPVV9OdHB3Tm5LWV92elN3VXBJU281eTdrVXdyRmo2MXVUQ3I5TWU0cW1ZenlNSGVMWmhwQ0NlcWZB?oc=5",
+  "d": "2026-12-02",
+  "sum": "Amazon launches Ergo, its first open-weight AI model built for coding and AI agents India Today",
+  "src": "India Today",
+  "topics": [
+   "agents",
+   "open-models"
+  ],
+  "launch": true,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
@@ -45,28 +443,6 @@
   "topics": [
    "agents",
    "post-training"
-  ],
-  "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "ty 1.0",
-  "u": "https://simonwillison.net/2026/Dec/1/ty/",
-  "d": "2026-12-02",
-  "sum": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migra",
-  "src": "Simon Willison",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-  "u": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-  "d": "2026-12-02",
-  "sum": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
-  "src": "Latent Space",
-  "topics": [
-   "multimodal"
   ],
   "launch": false,
   "firstSeen": "2026-12-03"
@@ -148,66 +524,11 @@
   "firstSeen": "2026-12-03"
  },
  {
-  "t": "Wellbeing and AI use: a study of 2,000 Claude users",
-  "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
-  "d": "2026-12-02",
-  "sum": "Wellbeing and AI use: a study of 2,000 Claude users Anthropic",
-  "src": "Anthropic",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "AWS is making Anthropic Claude available on-premises for the first time",
-  "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
-  "d": "2026-12-02",
-  "sum": "AWS is making Anthropic Claude available on-premises for the first time TechCrunch",
-  "src": "TechCrunch",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
   "t": "Amazon launches new AI model Ergo in pivot to business-first approach",
   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1FsMm1UaGJMNjRFaDRoellCSXUwWGFzT0Mya2Y0NXRHWmcxNm1nZmJhMExpQUZHYnljZnI2bEN6QlZ3NlFCTzMzZXkwbmE5R2pUejQyTUhMMW9mLVdiV2lHaF9Dc0RnaXNtQThWUzFXY0JoRG43Z0hXZi1XNnpMaUFfMmdpMWxlM0RqejhiQ200YkpabWJON2szem1OTWNjRTEzWEFGMTg?oc=5",
   "d": "2026-12-02",
   "sum": "Amazon launches new AI model Ergo in pivot to business-first approach Euronews.com",
   "src": "Euronews.com",
-  "topics": [],
-  "launch": true,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Amazon unveils new open-weight AI model, faster chip at annual conference",
-  "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
-  "d": "2026-12-02",
-  "sum": "Amazon unveils new open-weight AI model, faster chip at annual conference Reuters",
-  "src": "Reuters",
-  "topics": [
-   "open-models"
-  ],
-  "launch": true,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic",
-  "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUJTZ3lla0x6Q3ZsWHVSb2hDa2QwRnl3cEM1OUpTN24tS3VKZzBHWG45c3g5cW5Bb3VtSnc1bHJOcUVaSGJuazNUZnFTQmZCT1VuME1OVVJoQ25RR0xweUpKYnF6MkNkcjIxNUtvdlV4MEF3ajRCTFktQU1IbDVpdTlfTFNUZDBsTnVwdEZXVTQ5dmpaMkNHbmx5T2JxSzVoV1dYMTEwb0pwLXhMQ1NwT3hvbkxwaC03MzlWZ1FLMGJKZ3F2QVVnQ3Vub0c1cDlKMTVkVm82WmMtbGEyeFHSAeMBQVVfeXFMTXg0UUpJX05SV2RNR3NHaXhwMTQ2V2VBSXVFUXhISlRNMlQzS050VGd0a3E3QWFSOGtsMC0wN3haOFJnZ2JXUGtMbFZhcGtVWTYtbDctVHIyYTF1Q3R0akh4ajdNNE5lX0YxRFVPMDVhNTJOel9KdC1fN1J6QWhRU0RmNUNhZ2dqcFNObUVGcUdtb0ZjNjZ2ZlltNnc2cTR0VDROdEpkNmstQWpfWXQ1TEJnTGlQOWJKRjUweTJOV3Qxcy1DZWYyTEtZSmIxSXZtWjI5VzRZU0lSaExqUmNvNnVfcGc?oc=5",
-  "d": "2026-12-02",
-  "sum": "Amazon introduces open-weight AI model Ergo to take on OpenAI, Anthropic ET Enterprise AI",
-  "src": "ET Enterprise AI",
-  "topics": [
-   "open-models",
-   "strategy"
-  ],
-  "launch": true,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Amazon Launches Ergo AI Model And New Trainium3 Chip",
-  "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3dPWm8yWXpBaHB5bEtNdWVscndYQ2IxeTg4NWJGem5DN0xpWm9oaUQyUkNCOGJIaTd2enV4RmFta2JYSXJveHRBT3Q0ZEZUdU5HUzhwZVJZdy1mR0M3MUdyRmZIamhSOHQ5TU8xVENQck95bzJZeVBocnBDMVhFd1UtcVBENHRiVDdaU0k5SXVSclU?oc=5",
-  "d": "2026-12-02",
-  "sum": "Amazon Launches Ergo AI Model And New Trainium3 Chip APAC Media",
-  "src": "APAC Media",
   "topics": [],
   "launch": true,
   "firstSeen": "2026-12-03"
@@ -223,7 +544,7 @@
    "strategy"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "State of Open Source on Hugging Face: Fall 2026",
@@ -235,7 +556,7 @@
    "open-models"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Week Progress",
@@ -247,7 +568,7 @@
    "coding-agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
@@ -257,7 +578,7 @@
   "src": "Latent Space",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Securing the enterprise with AI detection and response",
@@ -272,7 +593,7 @@
    "strategy"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Raising the stakes for enterprise networks with AI modernization",
@@ -285,7 +606,7 @@
    "strategy"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -297,7 +618,78 @@
    "security"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+  "u": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "d": "2026-12-01",
+  "sum": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 461 # Comments: 206",
+  "src": "Hacker News",
+  "topics": [
+   "context-eng",
+   "cost"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Anthropic’s Claude finds theoretical way to crack complex data encryption",
+  "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjR3UUhNU2NGU3MxbXVlTm4wMGZzVHJWaHZUSVpfVmhwb0RHc2pNR3ktTjQ1MHFnemRpaklEcDMxeGtNUUpmS3ZVaUxmZF9JX015WmlBRERSYzdFTXRTMmZtRDRDLVVzX0RxaUc4bUpPd1g0T0ZldG9wQnZXM3k5YnNHaU9LQ0RtaXZRYlhydGVuQ2R2RTBkaGphTmc1WktEeG5mcjR4am1rZ09V?oc=5",
+  "d": "2026-12-01",
+  "sum": "Anthropic’s Claude finds theoretical way to crack complex data encryption Euronews.com",
+  "src": "Euronews.com",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Claude helps probe the math behind quantum-safe security",
+  "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzYtT1ZYaXJENjNRZmhJNS1Wa25OaVQtOS1pNVdZNFA1c3VDVFNlaFRHNHZFSUFMTUJZNFZxTnNjVk9fX3JWVEVpMDV5SUdMMzFBZWljaFR0Y1czSHVXU09xNi1BbXVfWlg5QzZ6S0NjVXF0d0tMYXFWbDBmVlJJOXBub1hRMWtQ?oc=5",
+  "d": "2026-12-01",
+  "sum": "Claude helps probe the math behind quantum-safe security IBM",
+  "src": "IBM",
+  "topics": [
+   "security"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Cisco and Anthropic secure Claude Cowork with AI Defense",
+  "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1lEYUZod2haVlBDVEZvUWZMdnR2ZnN0eTFBQnpMMTlCSFlxUkhiOHRrRTBITnVuMk1CX1owT0xPUFltS3V4LXFKeUhWVTcyZEw4V184a1ZranlPRTl6cHNieVJqVUoxZEFZeTh1ejZIRVdvWmpNZVN1cWQzR2J6cExJNUwtZExVS0NB?oc=5",
+  "d": "2026-12-01",
+  "sum": "Cisco and Anthropic secure Claude Cowork with AI Defense Cisco Blogs",
+  "src": "Cisco Blogs",
+  "topics": [
+   "ai-at-work"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon releases open-weight AI model as potential China crackdown looms",
+  "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
+  "d": "2026-12-01",
+  "sum": "Amazon releases open-weight AI model as potential China crackdown looms CNBC",
+  "src": "CNBC",
+  "topics": [
+   "open-models"
+  ],
+  "launch": true,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+  "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbjhaTEkxMUtKTG4wS1lrdDY0T3JXNEdfNWFYak53dlZUUTljaWdBcEI3UXhGRnNYczg5dEo4WGk3c0VXaVkyMnNSR0ZMM1VqbW9zVnhzeDJkbUhybV9BQ2FoRWdRaFozajJoRXlVRXJYV2Y3TFR4cFNDQm5aU3dqWDN4cTRoeGZGUk9xUUZsRklLdGMzdVJZRk9ZdDc0bTg?oc=5",
+  "d": "2026-12-01",
+  "sum": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date WIRED",
+  "src": "WIRED",
+  "topics": [
+   "open-models"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Muse Charm launches this week, and it’s going on sale today",
@@ -320,42 +712,6 @@
   "src": "explainx.ai",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Cisco and Anthropic secure Claude Cowork with AI Defense",
-  "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1lEYUZod2haVlBDVEZvUWZMdnR2ZnN0eTFBQnpMMTlCSFlxUkhiOHRrRTBITnVuMk1CX1owT0xPUFltS3V4LXFKeUhWVTcyZEw4V184a1ZranlPRTl6cHNieVJqVUoxZEFZeTh1ejZIRVdvWmpNZVN1cWQzR2J6cExJNUwtZExVS0NB?oc=5",
-  "d": "2026-12-01",
-  "sum": "Cisco and Anthropic secure Claude Cowork with AI Defense Cisco Blogs",
-  "src": "Cisco Blogs",
-  "topics": [
-   "ai-at-work"
-  ],
-  "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Claude helps probe the math behind quantum-safe security",
-  "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzYtT1ZYaXJENjNRZmhJNS1Wa25OaVQtOS1pNVdZNFA1c3VDVFNlaFRHNHZFSUFMTUJZNFZxTnNjVk9fX3JWVEVpMDV5SUdMMzFBZWljaFR0Y1czSHVXU09xNi1BbXVfWlg5QzZ6S0NjVXF0d0tMYXFWbDBmVlJJOXBub1hRMWtQ?oc=5",
-  "d": "2026-12-01",
-  "sum": "Claude helps probe the math behind quantum-safe security IBM",
-  "src": "IBM",
-  "topics": [
-   "security"
-  ],
-  "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Amazon releases open-weight AI model as potential China crackdown looms",
-  "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
-  "d": "2026-12-01",
-  "sum": "Amazon releases open-weight AI model as potential China crackdown looms CNBC",
-  "src": "CNBC",
-  "topics": [
-   "open-models"
-  ],
-  "launch": true,
   "firstSeen": "2026-12-03"
  },
  {
@@ -502,7 +858,7 @@
    "strategy"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "People must remain in control of the future",
@@ -514,7 +870,7 @@
    "security"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "How agents are reshaping software engineering",
@@ -526,7 +882,7 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "We're rolling out a new model training control for Search Services History.",
@@ -538,7 +894,7 @@
    "rag"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -550,7 +906,7 @@
    "multimodal"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "AutoFA: Towards Targeted AI Improvement",
@@ -560,7 +916,7 @@
   "src": "Hugging Face",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Edge AI in wonderland",
@@ -570,7 +926,7 @@
   "src": "Hugging Face",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "How Canva Competes in the AI Era: Models, Evals & MCP",
@@ -584,7 +940,7 @@
    "multimodal"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "AI has helped crack the No. 1 problem in math. What now?",
@@ -594,7 +950,7 @@
   "src": "MIT Technology Review",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Here’s what you need to know about AI’s potential threat to encryption",
@@ -604,7 +960,7 @@
   "src": "MIT Technology Review",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Greater Zurich: A frontier lab for physical AI",
@@ -616,7 +972,7 @@
    "open-models"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "AI learns from us. How can we learn from AI?",
@@ -626,7 +982,53 @@
   "src": "MIT Technology Review",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+  "u": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+  "d": "2026-11-30",
+  "sum": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 266 # Comments: 212",
+  "src": "Hacker News",
+  "topics": [
+   "fundamentals",
+   "rag",
+   "cost"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "u": "https://weights-as-code.pages.dev/",
+  "d": "2026-11-30",
+  "sum": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 534 # Comments: 187",
+  "src": "Hacker News",
+  "topics": [
+   "fundamentals"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "People report Claude sabotages any ML-related projects/tasks",
+  "u": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+  "d": "2026-11-30",
+  "sum": "Article URL: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ Comments URL: https://news.ycombinator.com/item?id=50698797 Points: 1118 # Comments: 376",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Claude and I found a dwarf planet candidate",
+  "u": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "d": "2026-11-30",
+  "sum": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 534 # Comments: 199",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Anthropic has postponed the launch of a new AI model to improve safety",
@@ -638,7 +1040,7 @@
    "security"
   ],
   "launch": true,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "India’s Push For Sovereign AI: The Launch Of Three Indigenous Foundation Models, 2026",
@@ -695,14 +1097,24 @@
   "firstSeen": "2026-12-02"
  },
  {
-  "t": "Claude and I found a dwarf planet candidate",
-  "u": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-  "d": "2026-11-30",
-  "sum": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 394 # Comments: 152",
+  "t": "Google account banned due to Gemini usage?",
+  "u": "https://twitter.com/complex_maths/status/2126864616538165581",
+  "d": "2026-11-29",
+  "sum": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 597 # Comments: 373",
   "src": "Hacker News",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-11-30"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’",
+  "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDJudDR5emdZclpqN2oyY0JmVlhQUTJhR0dDVVpnSnZfZmNBaGE3OEJGcVJ5VzZ1OThVUXdwRXJzeGs4YlA4Ykx4UTJCay1tZ1FUaTZPZUtxUGxVOG5PT2V4THVNMThIN0FMcnhtVzB4ek8zdVhONjRuVWNJcTc4MEdJbXRYOGFwLVBnbEZ5LXlaUklTQzN6VURWMzhrQzMwRkEtc19fUVBoQU0tWDFYMG5Md1V0WjNkSS04N3hLZ9IBxgFBVV95cUxPX1VmRXVqUU04SHJMNVUtWGw5Nzd1MHhFbHNYa3VPWGFjdUtzb0pnQWVEMks2clhIOUNZWTlVWHE4Rm11dlR1VVp3WDhBYWN1eWEtbjI0eHhPaTRqbGU2RGoxZExsV21rRDczdEQ4V3JncFpqS0o3QlNVb2JGYkFRWjh0UEVUMVB5R2JVckt3ejNTVm8ydEJOYWVFQ2NQRWdBOEM3UDl3S3VyYW45RnFfdG52bE9tUmNYNWpXUlVVbWg4ZHd3Tnc?oc=5",
+  "d": "2026-11-29",
+  "sum": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’ The Indian Express",
+  "src": "The Indian Express",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
@@ -725,16 +1137,6 @@
   "firstSeen": "2026-12-02"
  },
  {
-  "t": "Google account banned due to Gemini usage?",
-  "u": "https://twitter.com/complex_maths/status/2126864616538165581",
-  "d": "2026-11-29",
-  "sum": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 583 # Comments: 369",
-  "src": "Hacker News",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
   "t": "Anthropic denies that Claude is ‘trained to sabotage work’",
   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
   "d": "2026-11-29",
@@ -743,6 +1145,19 @@
   "topics": [],
   "launch": false,
   "firstSeen": "2026-11-30"
+ },
+ {
+  "t": "Evaluating agents entirely on the Hub",
+  "u": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "d": "2026-11-28",
+  "sum": "",
+  "src": "Hugging Face",
+  "topics": [
+   "agents",
+   "evals"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -755,7 +1170,7 @@
    "multimodal"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "datasette-charts 0.4a0",
@@ -767,7 +1182,7 @@
    "skills"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
@@ -777,7 +1192,31 @@
   "src": "Latent Space",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "u": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "d": "2026-11-28",
+  "sum": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 323 # Comments: 99",
+  "src": "Hacker News",
+  "topics": [
+   "fundamentals"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "u": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "d": "2026-11-28",
+  "sum": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 998 # Comments: 399",
+  "src": "Hacker News",
+  "topics": [
+   "coding-agents"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Dating company CEO tells Anthropic Claude: Do not impose your ideology and morals on us, after the AI age",
@@ -789,7 +1228,7 @@
    "coding-agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "The Hidden Economics of Tool-Using AI: Managing Context Overhead in Enterprise Agents (Part 1)",
@@ -802,31 +1241,7 @@
    "strategy"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-  "u": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-  "d": "2026-11-28",
-  "sum": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 321 # Comments: 98",
-  "src": "Hacker News",
-  "topics": [
-   "fundamentals"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
-  "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-  "u": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-  "d": "2026-11-28",
-  "sum": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 991 # Comments: 393",
-  "src": "Hacker News",
-  "topics": [
-   "coding-agents"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-30"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "datasette-mcp 0.4",
@@ -838,7 +1253,7 @@
    "mcp"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -850,7 +1265,27 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Claude sabotaging ML research tasks?",
+  "u": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+  "d": "2026-11-27",
+  "sum": "Article URL: https://twitter.com/RealAstropulse/status/2126119408997466389 Comments URL: https://news.ycombinator.com/item?id=50664325 Points: 832 # Comments: 346",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "\"What's Claude's fursona?\" and other questions",
+  "u": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+  "d": "2026-11-27",
+  "sum": "Article URL: https://herecomesthemoon.net/2026/11/whats-claudes-fursona/ Comments URL: https://news.ycombinator.com/item?id=50662933 Points: 217 # Comments: 229",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "AI Act",
@@ -868,26 +1303,6 @@
   "d": "2026-11-27",
   "sum": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right ap",
   "src": "The Verge AI",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
-  "t": "Claude sabotaging ML research tasks?",
-  "u": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-  "d": "2026-11-27",
-  "sum": "Article URL: https://twitter.com/RealAstropulse/status/2126119408997466389 Comments URL: https://news.ycombinator.com/item?id=50664325 Points: 821 # Comments: 343",
-  "src": "Hacker News",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
-  "t": "\"What's Claude's fursona?\" and other questions",
-  "u": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-  "d": "2026-11-27",
-  "sum": "Article URL: https://herecomesthemoon.net/2026/11/whats-claudes-fursona/ Comments URL: https://news.ycombinator.com/item?id=50662933 Points: 214 # Comments: 218",
-  "src": "Hacker News",
   "topics": [],
   "launch": false,
   "firstSeen": "2026-11-30"
@@ -935,7 +1350,7 @@
    "open-models"
   ],
   "launch": true,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -948,7 +1363,7 @@
    "evals"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Quoting Jack Despain Zhou",
@@ -960,7 +1375,7 @@
    "multimodal"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "The New York Times warns photographers not to update Photoshop over AI features",
@@ -970,7 +1385,7 @@
   "src": "Simon Willison",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
@@ -980,7 +1395,30 @@
   "src": "Latent Space",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+  "u": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+  "d": "2026-11-26",
+  "sum": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 429 # Comments: 340",
+  "src": "Hacker News",
+  "topics": [
+   "agents",
+   "mcp"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+  "u": "https://twitter.com/thsottiaux/status/2125784147889393806",
+  "d": "2026-11-26",
+  "sum": "Article URL: https://twitter.com/thsottiaux/status/2125784147889393806 Comments URL: https://news.ycombinator.com/item?id=50651117 Points: 516 # Comments: 280",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Anthropic says it moved its Claude API from Python to Rust with no downtime",
@@ -1048,29 +1486,6 @@
   "topics": [
    "multimodal"
   ],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
-  "t": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-  "u": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-  "d": "2026-11-26",
-  "sum": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 427 # Comments: 339",
-  "src": "Hacker News",
-  "topics": [
-   "agents",
-   "mcp"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
-  "t": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-  "u": "https://twitter.com/thsottiaux/status/2125784147889393806",
-  "d": "2026-11-26",
-  "sum": "Article URL: https://twitter.com/thsottiaux/status/2125784147889393806 Comments URL: https://news.ycombinator.com/item?id=50651117 Points: 516 # Comments: 282",
-  "src": "Hacker News",
-  "topics": [],
   "launch": false,
   "firstSeen": "2026-11-30"
  },
@@ -1146,7 +1561,7 @@
   "src": "Hugging Face",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Three LLM inflection points in twelve months",
@@ -1161,7 +1576,7 @@
    "multimodal"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
@@ -1173,7 +1588,29 @@
    "evals"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+  "u": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
+  "d": "2026-11-25",
+  "sum": "Article URL: https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F Comments URL: https://news.ycombinator.com/item?id=50638320 Points: 226 # Comments: 176",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Beam Dynamics adds Model Context Protocol support",
+  "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXhVLUNmeUVwWWlqSnZ5Y2J5djVLZi1ONU9LaE5OYTBteTlYWUJveGVvbFZLd3gzS2RJSWd3WGRfOWN6YzNIeXJZOW9EN2hHUUczVVFTNzJJQWdxaVJ3OGJIVnFsMnQwSWZQYTU0Nm5Kdk5Ha1l5aTJ5V1N5R3hIRjIxRVhwdjgzTU9pcUtIVE44T2pBZU9Z?oc=5",
+  "d": "2026-11-25",
+  "sum": "Beam Dynamics adds Model Context Protocol support TVBEurope",
+  "src": "TVBEurope",
+  "topics": [
+   "mcp"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "AI is straining America’s open records systems",
@@ -1198,18 +1635,6 @@
    "security"
   ],
   "launch": true,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Beam Dynamics adds Model Context Protocol support",
-  "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXhVLUNmeUVwWWlqSnZ5Y2J5djVLZi1ONU9LaE5OYTBteTlYWUJveGVvbFZLd3gzS2RJSWd3WGRfOWN6YzNIeXJZOW9EN2hHUUczVVFTNzJJQWdxaVJ3OGJIVnFsMnQwSWZQYTU0Nm5Kdk5Ha1l5aTJ5V1N5R3hIRjIxRVhwdjgzTU9pcUtIVE44T2pBZU9Z?oc=5",
-  "d": "2026-11-25",
-  "sum": "Beam Dynamics adds Model Context Protocol support TVBEurope",
-  "src": "TVBEurope",
-  "topics": [
-   "mcp"
-  ],
-  "launch": false,
   "firstSeen": "2026-12-03"
  },
  {
@@ -1295,16 +1720,6 @@
   "firstSeen": "2026-11-30"
  },
  {
-  "t": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-  "u": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-  "d": "2026-11-25",
-  "sum": "Article URL: https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F Comments URL: https://news.ycombinator.com/item?id=50638320 Points: 226 # Comments: 176",
-  "src": "Hacker News",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
   "t": "Anthropic Brings Claude Duet AI Agent to India",
   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2dlY3h5QWJKRVhJX1RXS2w3dmhZRUstYlZ3TWxsQjRhZWZNMnpUYzNUblBpRlc5cEV3NnlpUlJEM01yaGhWeVN4TVlZa3BTREh5S0lxbzlsSFRlVlR0M2J6Z2dXa3JuMHVMRVNJNUlTalpSajdrQUpIaHgxRGV3bGtUVHpzN0lDMFRVMQ?oc=5",
   "d": "2026-11-25",
@@ -1344,7 +1759,7 @@
   "src": "OpenAI",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Clay helps sales teams win with Codex and ChatGPT",
@@ -1357,7 +1772,7 @@
    "coding-agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "How iFood scales coding agents across 15,000 repositories",
@@ -1370,7 +1785,7 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "OpenAI and Cisco introduce Shirudo",
@@ -1382,7 +1797,7 @@
    "open-models"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "How Gemini is changing the game for Golden State's organization and fans.",
@@ -1392,7 +1807,7 @@
   "src": "Google AI",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Two Years of MCP Builders",
@@ -1405,7 +1820,7 @@
    "open-models"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "GPT 6.2 Astra Solves a Historical Mystery",
@@ -1419,7 +1834,7 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "datasette-charts 0.2a0",
@@ -1432,7 +1847,7 @@
    "skills"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "datasette-agent 0.7a1",
@@ -1444,7 +1859,7 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
@@ -1457,7 +1872,42 @@
    "open-models"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+  "u": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+  "d": "2026-11-24",
+  "sum": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
+  "src": "Latent Space",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "LLM agents work for their parent companies, not for you",
+  "u": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+  "d": "2026-11-24",
+  "sum": "Article URL: https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/ Comments URL: https://news.ycombinator.com/item?id=50627340 Points: 1037 # Comments: 417",
+  "src": "Hacker News",
+  "topics": [
+   "fundamentals",
+   "agents"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Archive Intel Launches Model Context Protocol (MCP) and Claude Compliance API Integration",
+  "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDBTQWxTSHo0UEE2ZTRBRU92Q2lhT0lfTWpqZDZlX1JEQWRWSEVFVmc2TDlCOUJxVjMwNVpsQk1nY3d6MjlpZzgzQzVYZWhOU2NieGN6b0ZuTDhyNHV6R0pWMmlVcEFRcC1ReTVxbFp6c21WV1RyM0RjaC1WZVd3NWgtNTk0LUNQNXNyQVRxYnZDOWZTTnJaNHBwQ0NuaWNMSUE?oc=5",
+  "d": "2026-11-24",
+  "sum": "Archive Intel Launches Model Context Protocol (MCP) and Claude Compliance API Integration Yahoo Finance",
+  "src": "Yahoo Finance",
+  "topics": [
+   "mcp"
+  ],
+  "launch": true,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "llm-glm 0.1",
@@ -1471,41 +1921,6 @@
   ],
   "launch": false,
   "firstSeen": "2026-12-03"
- },
- {
-  "t": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-  "u": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-  "d": "2026-11-24",
-  "sum": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-  "src": "Latent Space",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "Archive Intel Launches Model Context Protocol (MCP) and Claude Compliance API Integration",
-  "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDBTQWxTSHo0UEE2ZTRBRU92Q2lhT0lfTWpqZDZlX1JEQWRWSEVFVmc2TDlCOUJxVjMwNVpsQk1nY3d6MjlpZzgzQzVYZWhOU2NieGN6b0ZuTDhyNHV6R0pWMmlVcEFRcC1ReTVxbFp6c21WV1RyM0RjaC1WZVd3NWgtNTk0LUNQNXNyQVRxYnZDOWZTTnJaNHBwQ0NuaWNMSUE?oc=5",
-  "d": "2026-11-24",
-  "sum": "Archive Intel Launches Model Context Protocol (MCP) and Claude Compliance API Integration Yahoo Finance",
-  "src": "Yahoo Finance",
-  "topics": [
-   "mcp"
-  ],
-  "launch": true,
-  "firstSeen": "2026-12-03"
- },
- {
-  "t": "LLM agents work for their parent companies, not for you",
-  "u": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-  "d": "2026-11-24",
-  "sum": "Article URL: https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/ Comments URL: https://news.ycombinator.com/item?id=50627340 Points: 1034 # Comments: 417",
-  "src": "Hacker News",
-  "topics": [
-   "fundamentals",
-   "agents"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-30"
  },
  {
   "t": "Anthropic’s Claude Ship lets Claude approve routine pull requests",
@@ -1653,7 +2068,7 @@
   "src": "OpenAI",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Richpanel helps companies automate 50% of support in 30 days",
@@ -1665,7 +2080,7 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "A more tailored Google Search that’s uniquely yours",
@@ -1678,7 +2093,7 @@
    "rag"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Finding faster quantum algorithms with agents and formal verification",
@@ -1690,7 +2105,7 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "How to build and maintain an agentic evaluation",
@@ -1703,7 +2118,7 @@
    "evals"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "datasette-charts 0.1a0",
@@ -1788,7 +2203,29 @@
    "evals"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+  "u": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+  "d": "2026-11-22",
+  "sum": "Back in 2015, when I was still at Google, there was a small group of code-golf enthusiasts spending hours trying to save just one byte on their solutions for weekly code-golf problems. No matter how hard you tried, there always seemed to be another Googler who",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Show HN: I built a game where you are an LLM's subagent",
+  "u": "https://github.com/gulivan/worker755",
+  "d": "2026-11-22",
+  "sum": "Article URL: https://github.com/gulivan/worker755 Comments URL: https://news.ycombinator.com/item?id=50599762 Points: 363 # Comments: 90",
+  "src": "Hacker News",
+  "topics": [
+   "fundamentals"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "What Is MCP (Model Context Protocol)? A Guide for WordPress Users",
@@ -1800,7 +2237,7 @@
    "mcp"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Muru",
@@ -1814,28 +2251,6 @@
   ],
   "launch": false,
   "firstSeen": "2026-12-02"
- },
- {
-  "t": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-  "u": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-  "d": "2026-11-22",
-  "sum": "Back in 2015, when I was still at Google, there was a small group of code-golf enthusiasts spending hours trying to save just one byte on their solutions for weekly code-golf problems. No matter how hard you tried, there always seemed to be another Googler who",
-  "src": "Hacker News",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
-  "t": "Show HN: I built a game where you are an LLM's subagent",
-  "u": "https://github.com/gulivan/worker755",
-  "d": "2026-11-22",
-  "sum": "Article URL: https://github.com/gulivan/worker755 Comments URL: https://news.ycombinator.com/item?id=50599762 Points: 363 # Comments: 90",
-  "src": "Hacker News",
-  "topics": [
-   "fundamentals"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-30"
  },
  {
   "t": "Introducing GPT-6 Sol and Luna",
@@ -1865,7 +2280,7 @@
   "src": "Latent Space",
   "topics": [],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Quoting Ravi Vakil",
@@ -1949,7 +2364,7 @@
    "post-training"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Hebbia sees improvements in financial research with GPT-6 Astra",
@@ -1961,7 +2376,7 @@
    "evals"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Can AI help scientists identify promising drug candidates?",
@@ -1974,7 +2389,7 @@
    "evals"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
@@ -1987,7 +2402,7 @@
    "cost"
   ],
   "launch": true,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
@@ -1999,7 +2414,7 @@
    "cost"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
@@ -2012,7 +2427,17 @@
    "agents"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
+  "u": "https://git-aarvin.github.io/mei/",
+  "d": "2026-11-20",
+  "sum": "Article URL: https://git-aarvin.github.io/mei/ Comments URL: https://news.ycombinator.com/item?id=50568130 Points: 378 # Comments: 249",
+  "src": "Hacker News",
+  "topics": [],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
@@ -2025,7 +2450,19 @@
    "strategy"
   ],
   "launch": false,
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "t": "Lab Thread's MCP server lets scientists ask their own AI assistant about lab records",
+  "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGFIOTVWZVY4WTZDbUdBM0ZJckt2QUU0NGU4UXJyNWZnUmJzZ1EyemFvN3VELV82UUJ4bG5Wc1puSW5MaU0xdmdwVWliZTdKek1yREVNSE9qWmRCVFdKT2FiYllCelU3cXdUeWtEZmRFNW52UUI5TmJQTlBEMXB0ak00SmFJa3ZDS0xhZ0tINjk0NzZFZkpDQTh3dzJkRk9aajZxNlpNVUkyek9oOHNXdjZkcVdMaGtYcXc3SFdqYjdsdlBlUGcyNHpBTQ?oc=5",
+  "d": "2026-11-20",
+  "sum": "Lab Thread's MCP server lets scientists ask their own AI assistant about lab records MarketScale",
+  "src": "MarketScale",
+  "topics": [
+   "mcp"
+  ],
+  "launch": false,
+  "firstSeen": "2026-12-04"
  },
  {
   "t": "Quoting Levent Alpöge",
@@ -2083,16 +2520,6 @@
   "topics": [
    "evals"
   ],
-  "launch": false,
-  "firstSeen": "2026-11-30"
- },
- {
-  "t": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-  "u": "https://git-aarvin.github.io/mei/",
-  "d": "2026-11-20",
-  "sum": "Article URL: https://git-aarvin.github.io/mei/ Comments URL: https://news.ycombinator.com/item?id=50568130 Points: 378 # Comments: 249",
-  "src": "Hacker News",
-  "topics": [],
   "launch": false,
   "firstSeen": "2026-11-30"
  },
@@ -4133,434 +4560,5 @@
   ],
   "launch": false,
   "firstSeen": "2026-11-25"
- },
- {
-  "t": "A More Predictable Release Cycle for MCP",
-  "u": "https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/",
-  "d": "2026-11-11",
-  "sum": "We've spent a lot of time over the past two years talking about ways to improve MCP, add new features and capabilities, and get on a more predictable release cadence. Clearly, there has been no shortage of ideas both from the maintainer and broader developer c",
-  "src": "MCP blog",
-  "topics": [
-   "coding-agents",
-   "mcp"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-25"
- },
- {
-  "t": "[AINews] Mercor $750m Series D at $20B valuation, $3B run rate",
-  "u": "https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/",
-  "d": "2026-11-11",
-  "sum": "November 10, 2026 — Google GA's Gemini 4 Carbon.",
-  "src": "Latent Space",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-25"
- },
- {
-  "t": "AI Engineer Code Summit: OpenAI on New Ways of Working With Codex",
-  "u": "https://latent.space/p/codex-work/",
-  "d": "2026-11-11",
-  "sum": "On the first day of AIE Code Summit, OpenAI showed how developers can steer Codex by voice, hand off work to the cloud, and make use of dots.",
-  "src": "Latent Space",
-  "topics": [
-   "coding-agents",
-   "multimodal"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-25"
- },
- {
-  "t": "Designing for Agents — Zeno Rocha, Resend",
-  "u": "https://latent.space/p/resend/",
-  "d": "2026-11-11",
-  "sum": "Where does answer engine optimization (AEO) end and agent experience begin? Inside Resend, from the docs that help Claude Code pick an email API to the tools it uses to send.",
-  "src": "Latent Space",
-  "topics": [
-   "coding-agents",
-   "agents"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-25"
- },
- {
-  "t": "NaiveAI Promises 2,100 Tokens per Second. How Well Does It Code?",
-  "u": "https://latent.space/p/naiveai/",
-  "d": "2026-11-11",
-  "sum": "NaiveAI could potentially top Artificial Analysis’s speed rankings. Our hands-on test suggests its coding quality holds up against DeepSeek.",
-  "src": "Latent Space",
-  "topics": [
-   "fundamentals",
-   "open-models",
-   "cost"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-25"
- },
- {
-  "t": "llm 0.37.2",
-  "u": "https://simonwillison.net/2026/Nov/11/llm/",
-  "d": "2026-11-11",
-  "sum": "Release: llm 0.37.2 Fixes a security issue reported by Daniel de Araujo in GHSA-v9h7-jj4g-f862 and GHSA-r639-rr7r-x72w . LLM has a mechanism called extra-openai-models.yaml - now managed by the new-in-0.37 llm openai endpoint add command - for using LLM with O",
-  "src": "Simon Willison",
-  "topics": [
-   "fundamentals",
-   "security"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-23"
- },
- {
-  "t": "Scaling AI agents with open standards: Kurtis Van Gent on MCP and Agent Skills joining the AAIF",
-  "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXlxSDV0VVBJcFBBRDhuaVM0TDRCeUh3UXJuVlctTlBqNXYydlRFc2YwWmxKYU9aV1AtWndHQTBFLXpIVl9iSTlmZjVnalVWRXJSREgzM243Y2ZVejYtUlBiV3FfZDJ6bUVJWnh1U1JLUGVIWGhYR1Y4VzkzUjB5YlBsSmdMbGVQUVMwQVlibW84dw?oc=5",
-  "d": "2026-11-11",
-  "sum": "Scaling AI agents with open standards: Kurtis Van Gent on MCP and Agent Skills joining the AAIF Google Open Source Blog",
-  "src": "Google Open Source Blog",
-  "topics": [
-   "fundamentals",
-   "agents",
-   "mcp",
-   "skills",
-   "open-models"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-23"
- },
- {
-  "t": "Legora and DiliTrust partner to connect legal AI with contract and entity management for in-house legal teams",
-  "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM3BWdXkyNXNveXJFNnRwRTBOOTl6MEg4aDByc0lkZnJ0OVFUM3g5TVFYSjBETV80c0YtQ0ZrWlo4LTdpSGxSVUNKaUhJNkE3QTRuLWNCRnlHTlQ5ZXdGMVgwZDZRQUdFaGEyUmZLQ3dUMEE1TWZxTUdXeTVpcGRVQWNZZ0pCNmxYNFV1aG43Nkd1VkY4VGNoM0NsRHpQSzVqaWJpbVFReVQ4ZnIzdmwwWWZYdi1NeE1XV0V0YmloTVFjcDNoYkRkVXQ1Z0lUVXZGTHpB?oc=5",
-  "d": "2026-11-11",
-  "sum": "Legora and DiliTrust partner to connect legal AI with contract and entity management for in-house legal teams Legora",
-  "src": "Legora",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-23"
- },
- {
-  "t": "Anthropic's IPO roadshow video",
-  "u": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/",
-  "d": "2026-11-11",
-  "sum": "Anthropic's IPO roadshow video Anthropic kicked off their IPO roadshow yesterday, and their roadshow video has some previously unreleased information about how their business works. The section on \"Approach to compute\" with co-founder Tom Brown is particularly",
-  "src": "Simon Willison",
-  "topics": [
-   "multimodal"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-22"
- },
- {
-  "t": "Connect AI Agents to Telemetry with Observe MCP & CLI",
-  "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSURwd2hGSkg0VzdnMTBfc2NsNlQ4SmNwS3plNXBMUWczMlhMY2xVeGxvQ29Ed3VZaXhzRjl3Zkt1TVVTV3ZYY19QYzRxeUZmYllfMjRaRW1FWTVYSWhvQmZIQ09VamQ2QzZVWVBUVFY2V05ZcTU3RWg4WHZIeTlMZjMwRQ?oc=5",
-  "d": "2026-11-11",
-  "sum": "Connect AI Agents to Telemetry with Observe MCP & CLI Snowflake",
-  "src": "Snowflake",
-  "topics": [
-   "agents",
-   "mcp"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-18"
- },
- {
-  "t": "Anthropic Bankers Look to Increase IPO Valuation, Report Says",
-  "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUTgtOV9zN3Ywb2UycWxaSlNwOGltSV91cjMtRWdlNnJibWhnTVgtQkZkd0ZYU0NweVB5MEhaMkd6ZVNpUXlra3JiQ2ltcU4xUUUta0pPV2dqb19uWWpLZWVkanNqTnlsVEo2YmdFeGw2M2dNcGtGVHdGb1hBMTN4MFRteXhkbUctZWIxSURUQjcxczZxbmdtbGQ0d3ZLWWJCcjFQQVpwb1pjNHNzWlE?oc=5",
-  "d": "2026-11-11",
-  "sum": "Anthropic Bankers Look to Increase IPO Valuation, Report Says Bloomberg.com",
-  "src": "Bloomberg.com",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-17"
- },
- {
-  "t": "Anthropic launches new suits of AI office productivity tools in run up to IPO",
-  "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNlhCX21hbUtQSkR5SExrZVI2c09icmNlRkJ3bDlON3B1UUVpbkx2VnAwcXhzbzI5Z3lJUGlnUG1SUVFlczFUd0RHZG0wclNNNEp4MmgzZGtYVEJ4UDJrY3dJblRXMFFFOGI1T2VaZzFqWXRoMHVfTEctSE5wVEhLcVk5ZkdIRUpvMVAtZjV2NzMzTWxjUlVWRzRheDNQYTdCYWRUaA?oc=5",
-  "d": "2026-11-11",
-  "sum": "Anthropic launches new suits of AI office productivity tools in run up to IPO Fortune",
-  "src": "Fortune",
-  "topics": [
-   "ai-at-work"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-17"
- },
- {
-  "t": "New York launches new AI research centre and RAISE portal",
-  "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PeXU1YVF4cnY3VjE3M0hfZE9nWWdBNWhkWFFkOTVGZnFvMjEzM3pRX3JRdkJlYzNsejAydnNSSTk2a2VHTTJUc3VIRFFmWG5qT0VTaU1MQmpjcGlFQXV5VkJEaE1ESnQ4Q3NJVU1qSXd2THVKTmpPakx3?oc=5",
-  "d": "2026-11-11",
-  "sum": "New York launches new AI research centre and RAISE portal Digital Watch Observatory",
-  "src": "Digital Watch Observatory",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-14"
- },
- {
-  "t": "Cisco adds Anthropic’s Claude Mythos to AI Defense to help companies test their AI agents",
-  "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSzVhYldteUltSlBLcUVCRUdlRmR0TlhoRUJrbFNNWTlxV0hoYm1qVmlLM3FLNWlXLUFPWnR4U3JwZEU5eUFZUC1ONWZISk9UUTZVd29Fc3lqblNQbDNVdFhTRC1CQVdTSjIycFM3T0pualZ2OXRzcm1RczZzMEVmSDBFOTJ5Ny1LWVBfZkRYNC1PbzQ2QkNFRlVpU0pnX28wZzdvMTBabU5SM3pBLUdVczUxbU91WnFoN25QeUhxWDNnZHNQV0tEM3RTQWNQZWxqTTlCYTNDZVJCWm1sZXd3eEVQd251aDJMSHVMQVZDQ2ZmbUJQc2JDVGZhLTBpNEdY0gGGAkFVX3lxTE5wVGtLQVBvUi1fenN1WTJHVzcwQnFWcW5fcnNkaXpqaHVmbWNuMmVwWWZaMnF5LVM4dWpPZjM4SjBFeFRKc1QycnFIWjVjdUlFd2x4SnRhQUZmd0xKQlhNOGxPQjB3cTFwQ1hUeE1OSHBrenR4aUsyQ3I4aHh3aEJKcHJSdlVDWGs0WHlybnJKa0NvTEJaOERNd1ZVaXBQZ3JNeUI2Slk1TTBJa282R25Nb0lQLWRzTm9WWXVfVXNvVFA5R29xRkdINTZHZVJHdGF5ZU9tVWM5Vlh4c2ljZmtaTHJNN01VQlJmclJ4Zy1haFhfUE9wbW5zVUhfdDhITVAyRWJyZEE?oc=5",
-  "d": "2026-11-11",
-  "sum": "Cisco adds Anthropic’s Claude Mythos to AI Defense to help companies test their AI agents The Times of India",
-  "src": "The Times of India",
-  "topics": [
-   "agents"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-13"
- },
- {
-  "t": "MCP and A2A alone won’t scale AI agents",
-  "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzJzbDNDdkVhVjFHdEVoZXFDRVFaU0JHZi1CMGNZU3I0dlJwVHdqX3RkODhuWFNRcWhSVDE2aUxsQUxkMlM0R1E4VW1TWmdBZzhYQkh1VXpmRTZ1VjlHR3c1WlVTeVlZdGxROVlCUU11Qkc4NXJSazhCeDRzVEw3R0pPNUgzUUNrOXN1OTVB?oc=5",
-  "d": "2026-11-11",
-  "sum": "MCP and A2A alone won’t scale AI agents InfoWorld",
-  "src": "InfoWorld",
-  "topics": [
-   "agents",
-   "mcp"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-13"
- },
- {
-  "t": "Google Launches Access to Gemini 4 Carbon AI Model",
-  "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hd3B4LWxSanBMbEs5eFJKcmtqaEpzSHRvMEhlNzlQYUpvNHh0NkZxVkIzRjVxRWd4a004X3pIVl9tbVdBOFFMd190cmJhUmhnTS1WZUNKM2c5THRwT0ptOFdINmxCNmVzaExJX0N6cEI5ZE1PWjA0ejFBNE9KZk0?oc=5",
-  "d": "2026-11-11",
-  "sum": "Google Launches Access to Gemini 4 Carbon AI Model ForkLog",
-  "src": "ForkLog",
-  "topics": [],
-  "launch": true,
-  "firstSeen": "2026-11-13"
- },
- {
-  "t": "Google’s Tabletop AI experiment lets you build custom collaboration apps",
-  "u": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
-  "d": "2026-11-11",
-  "sum": "Google has cooked up a new experimental AI tool called Tabletop that generates customized collaborative hubs to help you coordinate with family, and friends. The Tabletop platform shares some visual similarities with workplace management apps like Asana and Mo",
-  "src": "The Verge AI",
-  "topics": [
-   "ai-at-work",
-   "tools"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-12"
- },
- {
-  "t": "Google’s AlphaGenome 2 zooms in on the cellular roots of disease",
-  "u": "https://www.theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model",
-  "d": "2026-11-11",
-  "sum": "Researchers at Google DeepMind have unveiled a new AI model designed to unravel how changes in our DNA affect different cells, giving scientists a more detailed view of a notoriously difficult problem that could hold important clues to the causes of disease - ",
-  "src": "The Verge AI",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-12"
- },
- {
-  "t": "Adobe’s AI experiments let you walk around in photos and interview your characters",
-  "u": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
-  "d": "2026-11-11",
-  "sum": "Some of the most impressive tech that Adobe showcases at its annual Max conference each year is the experimental features it's developing, and the latest of those tools are being announced today: they can transform images into explorable 3D scenes, design AI c",
-  "src": "The Verge AI",
-  "topics": [
-   "multimodal"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-12"
- },
- {
-  "t": "The US is winning the AI race. Jensen Huang could have blown it",
-  "u": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-  "d": "2026-11-11",
-  "sum": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth. The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI boom, and is cozy with presidents, CEOs, and all manner of i",
-  "src": "The Verge AI",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-12"
- },
- {
-  "t": "Cancer Will Be History In 10 Years: Anthropic CEO's Big Promise",
-  "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbGlIUU9rOF9fRU5VNnZrMk9VU0ZLUmVLX3U4LU0tVVRiQkYyTG1kTVNRclJ0cGk0VDAxN2xhdnZGcVBTTzkxY3lxVFNrWThyVU1PR2RDaGROTV9GWVdlRGhwYWZEZlVMNzhlT3NkaWZNeGR2dVI3WU9Ea2J5czR5RzZzRF96SXJRV1ZnQ25FdWlqTWRMYTR4QmswMXhxc3RTb1ZLX1ZpMWRNMWozUDFkR0pfbW9BUdIBvgFBVV95cUxNdWN4dGphV21JcFN3UlVjNS0wYnZrVUx3WXlzVlBkaTBzUE9UbzlxNmxpdGNQTGxHRWo5aExRekQ2WGRuS2wydjVOb2s5SnpNaWpUSHpnOEtIdDNwNmhCc0JDRmI0eGxkMTlKc0pwamhfWjQxWHpaUERYQkhJeTJSX2NTa0dHRmhNLWM2VjhvSFUxRVp2R3ZwX3lXYW9HMzI5SklFUDgyTl9HNVpnQ0hLRG1oMkpndExZXzhRalRn?oc=5",
-  "d": "2026-11-11",
-  "sum": "Cancer Will Be History In 10 Years: Anthropic CEO's Big Promise NDTV",
-  "src": "NDTV",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-12"
- },
- {
-  "t": "Helping caregivers use AI in everyday life",
-  "u": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-  "d": "2026-11-10",
-  "sum": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-  "src": "OpenAI",
-  "topics": [
-   "ai-at-work",
-   "skills"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Closing the AI guidance gap in education",
-  "u": "https://openai.com/index/closing-ai-guidance-gap-education",
-  "d": "2026-11-10",
-  "sum": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-  "src": "OpenAI",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Singapore Airlines elevates travel & work with OpenAI technology",
-  "u": "https://openai.com/index/singapore-airlines-travel-work",
-  "d": "2026-11-10",
-  "sum": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-  "src": "OpenAI",
-  "topics": [
-   "ai-at-work"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Work at the Frontier: AI’s effect on freelance work",
-  "u": "https://openai.com/index/ai-effect-on-freelance-work",
-  "d": "2026-11-10",
-  "sum": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-  "src": "OpenAI",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Cogent and OpenAI build cyber defense factories for enterprises",
-  "u": "https://openai.com/index/cogent-security",
-  "d": "2026-11-10",
-  "sum": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-  "src": "OpenAI",
-  "topics": [
-   "agents",
-   "security",
-   "strategy"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-  "u": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-  "d": "2026-11-10",
-  "sum": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-  "src": "Google AI",
-  "topics": [
-   "ai-at-work"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Google Cloud launches Gemini for healthcare.",
-  "u": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-  "d": "2026-11-10",
-  "sum": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-  "src": "Google AI",
-  "topics": [],
-  "launch": true,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Gemini 4 Carbon is now available",
-  "u": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-  "d": "2026-11-10",
-  "sum": "",
-  "src": "Google DeepMind",
-  "topics": [],
-  "launch": true,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-  "u": "https://deepmind.google/blog/introducing-alphaproof-code/",
-  "d": "2026-11-10",
-  "sum": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-  "src": "Google DeepMind",
-  "topics": [
-   "agents"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Opening the datasets behind our AI weather models",
-  "u": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-  "d": "2026-11-10",
-  "sum": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-  "src": "Google DeepMind",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-  "u": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-  "d": "2026-11-10",
-  "sum": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-  "src": "Google DeepMind",
-  "topics": [
-   "multimodal",
-   "security"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Pay for Hugging Face Hub with your Google Cloud Account",
-  "u": "https://huggingface.co/blog/hub-gcp-marketplace",
-  "d": "2026-11-10",
-  "sum": "",
-  "src": "Hugging Face",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Decision Models in Hugging Face",
-  "u": "https://huggingface.co/blog/decision",
-  "d": "2026-11-10",
-  "sum": "",
-  "src": "Hugging Face",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "Exploring File Uploads and Downloads in MCP",
-  "u": "https://blog.modelcontextprotocol.io/posts/exploring-file-uploads-and-downloads-in-mcp/",
-  "d": "2026-11-10",
-  "sum": "The Model Context Protocol (MCP) started out as a simple way to connect models to tools, and that principle is still very much at its heart. Over the past two years, the things people build with the protocol have become more ambitious. Much more ambitious. Man",
-  "src": "MCP blog",
-  "topics": [
-   "mcp"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "[AINews] Fable 5.2 retakes World #1 LLM spot as $ANT IPO roadshow begins",
-  "u": "https://latent.space/p/ainews-fable-5-2-retakes-world-1-llm-spot-as-ant-ipo-roadshow-begins/",
-  "d": "2026-11-10",
-  "sum": "November 9, 2026 — Claude Fable 5.2 and Mythos 5.2 arrive on Anthropic’s IPO roadshow day. How much thinking is worth paying for?",
-  "src": "Latent Space",
-  "topics": [
-   "fundamentals"
-  ],
-  "launch": false,
-  "firstSeen": "2026-11-24"
- },
- {
-  "t": "The backlash about data centers might really just be about electricity",
-  "u": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-  "d": "2026-11-10",
-  "sum": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. As voters went to the polls across the US last week, I was in Ashburn, Virginia, part of what’s known as Data Center Alley",
-  "src": "MIT Technology Review",
-  "topics": [],
-  "launch": false,
-  "firstSeen": "2026-11-24"
  }
 ]
