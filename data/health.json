@@ -1,15 +1,15 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 17
+   "items": 16
   },
   {
    "source": "Google AI",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "source": "Google DeepMind",
@@ -24,12 +24,12 @@
   {
    "source": "MCP blog",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Simon Willison",
    "ok": true,
-   "items": 14
+   "items": 13
   },
   {
    "source": "Latent Space",
@@ -39,17 +39,17 @@
   {
    "source": "MIT Technology Review",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "source": "The Verge AI",
    "ok": true,
-   "items": 8
+   "items": 10
   },
   {
    "source": "Hacker News",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "News: Anthropic",
