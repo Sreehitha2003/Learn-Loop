@@ -1,15 +1,15 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 21
+   "items": 24
   },
   {
    "source": "Google AI",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "source": "Google DeepMind",
@@ -19,7 +19,7 @@
   {
    "source": "Hugging Face",
    "ok": true,
-   "items": 14
+   "items": 13
   },
   {
    "source": "MCP blog",
@@ -48,8 +48,8 @@
   },
   {
    "source": "Hacker News",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "HTTP 502"
   },
   {
    "source": "News: Anthropic",
