@@ -1,10 +1,10 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 24
+   "items": 25
   },
   {
    "source": "Google AI",
@@ -29,7 +29,7 @@
   {
    "source": "Simon Willison",
    "ok": true,
-   "items": 16
+   "items": 18
   },
   {
    "source": "Latent Space",
@@ -39,7 +39,7 @@
   {
    "source": "MIT Technology Review",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "source": "The Verge AI",
