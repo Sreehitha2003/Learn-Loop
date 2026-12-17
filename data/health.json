@@ -1,25 +1,25 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 31
+   "items": 27
   },
   {
    "source": "Google AI",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "source": "Google DeepMind",
    "ok": true,
-   "items": 2
+   "items": 4
   },
   {
    "source": "Hugging Face",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "source": "MCP blog",
@@ -34,12 +34,12 @@
   {
    "source": "Latent Space",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "source": "MIT Technology Review",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "source": "The Verge AI",
@@ -49,7 +49,7 @@
   {
    "source": "Hacker News",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "This operation was aborted"
   },
   {
    "source": "News: Anthropic",
