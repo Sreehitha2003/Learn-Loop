@@ -1,20 +1,20 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 26
+   "items": 30
   },
   {
    "source": "Google AI",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "source": "Google DeepMind",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "source": "Hugging Face",
@@ -29,7 +29,7 @@
   {
    "source": "Simon Willison",
    "ok": true,
-   "items": 13
+   "items": 11
   },
   {
    "source": "Latent Space",
@@ -49,12 +49,12 @@
   {
    "source": "Hacker News",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "fetch failed"
   },
   {
    "source": "News: Anthropic",
-   "ok": true,
-   "items": 8
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "source": "News: MCP",
