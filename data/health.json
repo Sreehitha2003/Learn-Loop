@@ -1,15 +1,15 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 27
+   "items": 24
   },
   {
    "source": "Google AI",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "source": "Google DeepMind",
@@ -34,7 +34,7 @@
   {
    "source": "Latent Space",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "source": "MIT Technology Review",
@@ -44,7 +44,7 @@
   {
    "source": "The Verge AI",
    "ok": true,
-   "items": 6
+   "items": 8
   },
   {
    "source": "Hacker News",
