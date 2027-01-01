@@ -1,45 +1,45 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "health": [
   {
    "source": "OpenAI",
    "ok": true,
-   "items": 18
+   "items": 16
   },
   {
    "source": "Google AI",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "source": "Google DeepMind",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "source": "Hugging Face",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "source": "MCP blog",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Simon Willison",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "source": "Latent Space",
    "ok": true,
-   "items": 16
+   "items": 15
   },
   {
    "source": "MIT Technology Review",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "source": "The Verge AI",
@@ -49,7 +49,7 @@
   {
    "source": "Hacker News",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "This operation was aborted"
   },
   {
    "source": "News: Anthropic",
